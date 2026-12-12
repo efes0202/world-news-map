@@ -1,0 +1,12 @@
+{
+  "name": "world-news-map",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Static prototype: click a country, read its news, compare political perspectives.",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "snapshot": "node tools/snapshot.mjs",
+    "test": "node tests/e2e.mjs"
+  }
+}

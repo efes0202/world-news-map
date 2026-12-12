@@ -1,0 +1,1254 @@
+{
+ "meta": {
+  "version": "0.1-prototype",
+  "compiled": "2026-12-12",
+  "warning": "APPROXIMATE first version. Labels were compiled by hand from memory of public ratings (AllSides, Media Bias Fact Check) and from Wikipedia descriptions / press-freedom reports for state ownership. They were NOT re-verified against those sites when this file was made and ratings change over time. Outlets we are not sure about are left out and show as 'unrated'. 'Leaning' describes an outlet's general editorial position, not any single article.",
+  "leanings": [
+   "left",
+   "center-left",
+   "center",
+   "center-right",
+   "right",
+   "state media"
+  ],
+  "confidenceLevels": {
+   "high": "widely agreed",
+   "medium": "most raters agree",
+   "low": "uncertain or raters disagree"
+  },
+  "sources": {
+   "AllSides": "https://www.allsides.com/media-bias/ratings",
+   "Media Bias Fact Check": "https://mediabiasfactcheck.com",
+   "Wikipedia (political position)": "https://en.wikipedia.org (each outlet's article)",
+   "Wikipedia / RSF (ownership & funding)": "https://rsf.org/en/index and https://en.wikipedia.org"
+  }
+ },
+ "outlets": [
+  {
+   "domain": "nytimes.com",
+   "name": "The New York Times",
+   "country": "US",
+   "leaning": "center-left",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "washingtonpost.com",
+   "name": "The Washington Post",
+   "country": "US",
+   "leaning": "center-left",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "cnn.com",
+   "name": "CNN",
+   "country": "US",
+   "leaning": "center-left",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "msnbc.com",
+   "name": "MSNBC",
+   "country": "US",
+   "leaning": "left",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "huffpost.com",
+   "name": "HuffPost",
+   "country": "US",
+   "leaning": "left",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "politico.com",
+   "name": "Politico",
+   "country": "US",
+   "leaning": "center-left",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "usatoday.com",
+   "name": "USA Today",
+   "country": "US",
+   "leaning": "center-left",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "npr.org",
+   "name": "NPR",
+   "country": "US",
+   "leaning": "center-left",
+   "source": "Media Bias Fact Check",
+   "confidence": "low"
+  },
+  {
+   "domain": "wsj.com",
+   "name": "The Wall Street Journal",
+   "country": "US",
+   "leaning": "center",
+   "source": "AllSides (news)",
+   "confidence": "low",
+   "note": "Opinion section leans right."
+  },
+  {
+   "domain": "reuters.com",
+   "name": "Reuters",
+   "country": "US",
+   "leaning": "center",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "apnews.com",
+   "name": "Associated Press",
+   "country": "US",
+   "leaning": "center",
+   "source": "Media Bias Fact Check",
+   "confidence": "medium"
+  },
+  {
+   "domain": "foxnews.com",
+   "name": "Fox News",
+   "country": "US",
+   "leaning": "right",
+   "source": "AllSides",
+   "confidence": "high"
+  },
+  {
+   "domain": "breitbart.com",
+   "name": "Breitbart",
+   "country": "US",
+   "leaning": "right",
+   "source": "AllSides",
+   "confidence": "high"
+  },
+  {
+   "domain": "nypost.com",
+   "name": "New York Post",
+   "country": "US",
+   "leaning": "center-right",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "washingtontimes.com",
+   "name": "The Washington Times",
+   "country": "US",
+   "leaning": "center-right",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "dailywire.com",
+   "name": "The Daily Wire",
+   "country": "US",
+   "leaning": "right",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "voanews.com",
+   "name": "Voice of America",
+   "country": "US",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "medium",
+   "note": "US government funded international broadcaster."
+  },
+  {
+   "domain": "bbc.com",
+   "name": "BBC",
+   "country": "GB",
+   "leaning": "center",
+   "source": "AllSides",
+   "confidence": "medium",
+   "note": "Public broadcaster; other raters place it center-left."
+  },
+  {
+   "domain": "bbc.co.uk",
+   "name": "BBC",
+   "country": "GB",
+   "leaning": "center",
+   "source": "AllSides",
+   "confidence": "medium",
+   "note": "Public broadcaster; other raters place it center-left."
+  },
+  {
+   "domain": "theguardian.com",
+   "name": "The Guardian",
+   "country": "GB",
+   "leaning": "center-left",
+   "source": "AllSides",
+   "confidence": "high"
+  },
+  {
+   "domain": "independent.co.uk",
+   "name": "The Independent",
+   "country": "GB",
+   "leaning": "center-left",
+   "source": "Media Bias Fact Check",
+   "confidence": "medium"
+  },
+  {
+   "domain": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "country": "GB",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "thetimes.co.uk",
+   "name": "The Times",
+   "country": "GB",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "telegraph.co.uk",
+   "name": "The Telegraph",
+   "country": "GB",
+   "leaning": "center-right",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "country": "GB",
+   "leaning": "right",
+   "source": "AllSides",
+   "confidence": "high"
+  },
+  {
+   "domain": "express.co.uk",
+   "name": "Daily Express",
+   "country": "GB",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "thesun.co.uk",
+   "name": "The Sun",
+   "country": "GB",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "demorgen.be",
+   "name": "De Morgen",
+   "country": "BE",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "vrt.be",
+   "name": "VRT NWS",
+   "country": "BE",
+   "leaning": "center",
+   "source": "Public broadcaster (assumed center, no formal rating found)",
+   "confidence": "low"
+  },
+  {
+   "domain": "standaard.be",
+   "name": "De Standaard",
+   "country": "BE",
+   "leaning": "center",
+   "source": "Wikipedia (political position)",
+   "confidence": "low"
+  },
+  {
+   "domain": "volkskrant.nl",
+   "name": "de Volkskrant",
+   "country": "NL",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "trouw.nl",
+   "name": "Trouw",
+   "country": "NL",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "low"
+  },
+  {
+   "domain": "nrc.nl",
+   "name": "NRC",
+   "country": "NL",
+   "leaning": "center",
+   "source": "Wikipedia (political position)",
+   "confidence": "low"
+  },
+  {
+   "domain": "telegraaf.nl",
+   "name": "De Telegraaf",
+   "country": "NL",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "ad.nl",
+   "name": "Algemeen Dagblad",
+   "country": "NL",
+   "leaning": "center",
+   "source": "Wikipedia (political position)",
+   "confidence": "low"
+  },
+  {
+   "domain": "nos.nl",
+   "name": "NOS",
+   "country": "NL",
+   "leaning": "center",
+   "source": "Public broadcaster (assumed center, no formal rating found)",
+   "confidence": "low"
+  },
+  {
+   "domain": "geenstijl.nl",
+   "name": "GeenStijl",
+   "country": "NL",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "low"
+  },
+  {
+   "domain": "lemonde.fr",
+   "name": "Le Monde",
+   "country": "FR",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "liberation.fr",
+   "name": "Libération",
+   "country": "FR",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "humanite.fr",
+   "name": "L'Humanité",
+   "country": "FR",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "lefigaro.fr",
+   "name": "Le Figaro",
+   "country": "FR",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "valeursactuelles.com",
+   "name": "Valeurs actuelles",
+   "country": "FR",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "spiegel.de",
+   "name": "Der Spiegel",
+   "country": "DE",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "zeit.de",
+   "name": "Die Zeit",
+   "country": "DE",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "sueddeutsche.de",
+   "name": "Süddeutsche Zeitung",
+   "country": "DE",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "taz.de",
+   "name": "taz",
+   "country": "DE",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "faz.net",
+   "name": "FAZ",
+   "country": "DE",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "welt.de",
+   "name": "Die Welt",
+   "country": "DE",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "bild.de",
+   "name": "Bild",
+   "country": "DE",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "low",
+   "note": "Populist tabloid; some raters say right."
+  },
+  {
+   "domain": "jungefreiheit.de",
+   "name": "Junge Freiheit",
+   "country": "DE",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "tagesschau.de",
+   "name": "Tagesschau (ARD)",
+   "country": "DE",
+   "leaning": "center",
+   "source": "Public broadcaster (assumed center, no formal rating found)",
+   "confidence": "low"
+  },
+  {
+   "domain": "trthaber.com",
+   "name": "TRT Haber",
+   "country": "TR",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "Turkish state broadcaster."
+  },
+  {
+   "domain": "trtworld.com",
+   "name": "TRT World",
+   "country": "TR",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "Turkish state broadcaster."
+  },
+  {
+   "domain": "aa.com.tr",
+   "name": "Anadolu Agency",
+   "country": "TR",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "State-run news agency."
+  },
+  {
+   "domain": "dailysabah.com",
+   "name": "Daily Sabah",
+   "country": "TR",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium",
+   "note": "Strongly pro-government."
+  },
+  {
+   "domain": "sabah.com.tr",
+   "name": "Sabah",
+   "country": "TR",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium",
+   "note": "Strongly pro-government."
+  },
+  {
+   "domain": "yenisafak.com",
+   "name": "Yeni Şafak",
+   "country": "TR",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium",
+   "note": "Islamist, pro-government."
+  },
+  {
+   "domain": "cumhuriyet.com.tr",
+   "name": "Cumhuriyet",
+   "country": "TR",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium",
+   "note": "Kemalist, secular, opposition."
+  },
+  {
+   "domain": "birgun.net",
+   "name": "BirGün",
+   "country": "TR",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "evrensel.com.tr",
+   "name": "Evrensel",
+   "country": "TR",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "rt.com",
+   "name": "RT",
+   "country": "RU",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "State-funded."
+  },
+  {
+   "domain": "tass.com",
+   "name": "TASS",
+   "country": "RU",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "State news agency."
+  },
+  {
+   "domain": "tass.ru",
+   "name": "TASS",
+   "country": "RU",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "State news agency."
+  },
+  {
+   "domain": "ria.ru",
+   "name": "RIA Novosti",
+   "country": "RU",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "State news agency."
+  },
+  {
+   "domain": "sputnikglobe.com",
+   "name": "Sputnik",
+   "country": "RU",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "State-funded."
+  },
+  {
+   "domain": "rg.ru",
+   "name": "Rossiyskaya Gazeta",
+   "country": "RU",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "Official government newspaper."
+  },
+  {
+   "domain": "1tv.ru",
+   "name": "Channel One Russia",
+   "country": "RU",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "State-controlled TV."
+  },
+  {
+   "domain": "kremlin.ru",
+   "name": "Kremlin.ru",
+   "country": "RU",
+   "leaning": "state media",
+   "source": "Official government site",
+   "confidence": "high"
+  },
+  {
+   "domain": "meduza.io",
+   "name": "Meduza",
+   "country": "RU",
+   "leaning": "center-left",
+   "source": "Media Bias Fact Check",
+   "confidence": "medium",
+   "note": "Independent, based in Latvia."
+  },
+  {
+   "domain": "themoscowtimes.com",
+   "name": "The Moscow Times",
+   "country": "RU",
+   "leaning": "center-left",
+   "source": "Media Bias Fact Check",
+   "confidence": "medium",
+   "note": "Independent, based in Amsterdam."
+  },
+  {
+   "domain": "ukrinform.net",
+   "name": "Ukrinform",
+   "country": "UA",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "medium",
+   "note": "State news agency."
+  },
+  {
+   "domain": "ukrinform.ua",
+   "name": "Ukrinform",
+   "country": "UA",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "medium",
+   "note": "State news agency."
+  },
+  {
+   "domain": "kyivindependent.com",
+   "name": "The Kyiv Independent",
+   "country": "UA",
+   "leaning": "center-left",
+   "source": "Media Bias Fact Check",
+   "confidence": "low"
+  },
+  {
+   "domain": "suspilne.media",
+   "name": "Suspilne",
+   "country": "UA",
+   "leaning": "center",
+   "source": "Public broadcaster (assumed center, no formal rating found)",
+   "confidence": "low"
+  },
+  {
+   "domain": "haaretz.com",
+   "name": "Haaretz",
+   "country": "IL",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "jpost.com",
+   "name": "The Jerusalem Post",
+   "country": "IL",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "timesofisrael.com",
+   "name": "The Times of Israel",
+   "country": "IL",
+   "leaning": "center",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "ynetnews.com",
+   "name": "Ynet",
+   "country": "IL",
+   "leaning": "center",
+   "source": "Wikipedia (political position)",
+   "confidence": "low"
+  },
+  {
+   "domain": "israelhayom.com",
+   "name": "Israel Hayom",
+   "country": "IL",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "high",
+   "note": "Seen as pro-Netanyahu."
+  },
+  {
+   "domain": "aljazeera.com",
+   "name": "Al Jazeera",
+   "country": "QA",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "medium",
+   "note": "Funded by the Qatari state; AllSides rates its English site Lean Left."
+  },
+  {
+   "domain": "aljazeera.net",
+   "name": "Al Jazeera (Arabic)",
+   "country": "QA",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "medium",
+   "note": "Funded by the Qatari state."
+  },
+  {
+   "domain": "xinhuanet.com",
+   "name": "Xinhua",
+   "country": "CN",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high"
+  },
+  {
+   "domain": "news.cn",
+   "name": "Xinhua",
+   "country": "CN",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high"
+  },
+  {
+   "domain": "people.com.cn",
+   "name": "People's Daily",
+   "country": "CN",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high"
+  },
+  {
+   "domain": "chinadaily.com.cn",
+   "name": "China Daily",
+   "country": "CN",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high"
+  },
+  {
+   "domain": "globaltimes.cn",
+   "name": "Global Times",
+   "country": "CN",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high"
+  },
+  {
+   "domain": "cgtn.com",
+   "name": "CGTN",
+   "country": "CN",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high"
+  },
+  {
+   "domain": "cctv.com",
+   "name": "CCTV",
+   "country": "CN",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high"
+  },
+  {
+   "domain": "china.org.cn",
+   "name": "China.org.cn",
+   "country": "CN",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high"
+  },
+  {
+   "domain": "thehindu.com",
+   "name": "The Hindu",
+   "country": "IN",
+   "leaning": "center-left",
+   "source": "Media Bias Fact Check",
+   "confidence": "medium"
+  },
+  {
+   "domain": "indianexpress.com",
+   "name": "The Indian Express",
+   "country": "IN",
+   "leaning": "center-left",
+   "source": "Media Bias Fact Check",
+   "confidence": "low"
+  },
+  {
+   "domain": "scroll.in",
+   "name": "Scroll.in",
+   "country": "IN",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "thewire.in",
+   "name": "The Wire",
+   "country": "IN",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "ndtv.com",
+   "name": "NDTV",
+   "country": "IN",
+   "leaning": "center-left",
+   "source": "Media Bias Fact Check",
+   "confidence": "low"
+  },
+  {
+   "domain": "timesofindia.indiatimes.com",
+   "name": "The Times of India",
+   "country": "IN",
+   "leaning": "center-right",
+   "source": "Media Bias Fact Check",
+   "confidence": "low"
+  },
+  {
+   "domain": "republicworld.com",
+   "name": "Republic World",
+   "country": "IN",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium",
+   "note": "Strongly pro-government."
+  },
+  {
+   "domain": "opindia.com",
+   "name": "OpIndia",
+   "country": "IN",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "ddnews.gov.in",
+   "name": "DD News",
+   "country": "IN",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "Public broadcaster run by the government."
+  },
+  {
+   "domain": "folha.uol.com.br",
+   "name": "Folha de S.Paulo",
+   "country": "BR",
+   "leaning": "center",
+   "source": "Wikipedia (political position)",
+   "confidence": "low"
+  },
+  {
+   "domain": "oglobo.globo.com",
+   "name": "O Globo",
+   "country": "BR",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "g1.globo.com",
+   "name": "g1 (Globo)",
+   "country": "BR",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "estadao.com.br",
+   "name": "O Estado de S. Paulo",
+   "country": "BR",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "cartacapital.com.br",
+   "name": "CartaCapital",
+   "country": "BR",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "brasil247.com",
+   "name": "Brasil 247",
+   "country": "BR",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "revistaoeste.com",
+   "name": "Revista Oeste",
+   "country": "BR",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "gazetadopovo.com.br",
+   "name": "Gazeta do Povo",
+   "country": "BR",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "agenciabrasil.ebc.com.br",
+   "name": "Agência Brasil",
+   "country": "BR",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "medium",
+   "note": "Run by the public company EBC."
+  },
+  {
+   "domain": "cbc.ca",
+   "name": "CBC News",
+   "country": "CA",
+   "leaning": "center-left",
+   "source": "AllSides",
+   "confidence": "low"
+  },
+  {
+   "domain": "thestar.com",
+   "name": "Toronto Star",
+   "country": "CA",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "globalnews.ca",
+   "name": "Global News",
+   "country": "CA",
+   "leaning": "center",
+   "source": "Media Bias Fact Check",
+   "confidence": "low"
+  },
+  {
+   "domain": "nationalpost.com",
+   "name": "National Post",
+   "country": "CA",
+   "leaning": "center-right",
+   "source": "AllSides",
+   "confidence": "medium"
+  },
+  {
+   "domain": "abc.net.au",
+   "name": "ABC Australia",
+   "country": "AU",
+   "leaning": "center",
+   "source": "AllSides",
+   "confidence": "low",
+   "note": "Public broadcaster."
+  },
+  {
+   "domain": "smh.com.au",
+   "name": "Sydney Morning Herald",
+   "country": "AU",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "theaustralian.com.au",
+   "name": "The Australian",
+   "country": "AU",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "skynews.com.au",
+   "name": "Sky News Australia",
+   "country": "AU",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "elpais.com",
+   "name": "El País",
+   "country": "ES",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "eldiario.es",
+   "name": "elDiario.es",
+   "country": "ES",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "elmundo.es",
+   "name": "El Mundo",
+   "country": "ES",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "abc.es",
+   "name": "ABC (Spain)",
+   "country": "ES",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "lavanguardia.com",
+   "name": "La Vanguardia",
+   "country": "ES",
+   "leaning": "center",
+   "source": "Wikipedia (political position)",
+   "confidence": "low"
+  },
+  {
+   "domain": "repubblica.it",
+   "name": "la Repubblica",
+   "country": "IT",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "ilfattoquotidiano.it",
+   "name": "Il Fatto Quotidiano",
+   "country": "IT",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "low"
+  },
+  {
+   "domain": "corriere.it",
+   "name": "Corriere della Sera",
+   "country": "IT",
+   "leaning": "center",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "ilgiornale.it",
+   "name": "il Giornale",
+   "country": "IT",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "liberoquotidiano.it",
+   "name": "Libero",
+   "country": "IT",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "asahi.com",
+   "name": "The Asahi Shimbun",
+   "country": "JP",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "mainichi.jp",
+   "name": "The Mainichi",
+   "country": "JP",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "yomiuri.co.jp",
+   "name": "The Yomiuri Shimbun",
+   "country": "JP",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "sankei.com",
+   "name": "The Sankei Shimbun",
+   "country": "JP",
+   "leaning": "right",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "japantimes.co.jp",
+   "name": "The Japan Times",
+   "country": "JP",
+   "leaning": "center",
+   "source": "Wikipedia (political position)",
+   "confidence": "low"
+  },
+  {
+   "domain": "hani.co.kr",
+   "name": "The Hankyoreh",
+   "country": "KR",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "chosun.com",
+   "name": "The Chosun Ilbo",
+   "country": "KR",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "donga.com",
+   "name": "The Dong-A Ilbo",
+   "country": "KR",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "presstv.ir",
+   "name": "Press TV",
+   "country": "IR",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high"
+  },
+  {
+   "domain": "presstv.co.uk",
+   "name": "Press TV",
+   "country": "IR",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high"
+  },
+  {
+   "domain": "irna.ir",
+   "name": "IRNA",
+   "country": "IR",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high"
+  },
+  {
+   "domain": "tasnimnews.com",
+   "name": "Tasnim News",
+   "country": "IR",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "Linked to the IRGC."
+  },
+  {
+   "domain": "farsnews.ir",
+   "name": "Fars News",
+   "country": "IR",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "high",
+   "note": "Linked to the IRGC."
+  },
+  {
+   "domain": "tehrantimes.com",
+   "name": "Tehran Times",
+   "country": "IR",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "jornada.com.mx",
+   "name": "La Jornada",
+   "country": "MX",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "eluniversal.com.mx",
+   "name": "El Universal",
+   "country": "MX",
+   "leaning": "center",
+   "source": "Wikipedia (political position)",
+   "confidence": "low"
+  },
+  {
+   "domain": "reforma.com",
+   "name": "Reforma",
+   "country": "MX",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "pagina12.com.ar",
+   "name": "Página/12",
+   "country": "AR",
+   "leaning": "left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "clarin.com",
+   "name": "Clarín",
+   "country": "AR",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "lanacion.com.ar",
+   "name": "La Nación",
+   "country": "AR",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "wyborcza.pl",
+   "name": "Gazeta Wyborcza",
+   "country": "PL",
+   "leaning": "center-left",
+   "source": "Wikipedia (political position)",
+   "confidence": "high"
+  },
+  {
+   "domain": "rp.pl",
+   "name": "Rzeczpospolita",
+   "country": "PL",
+   "leaning": "center-right",
+   "source": "Wikipedia (political position)",
+   "confidence": "medium"
+  },
+  {
+   "domain": "ahram.org.eg",
+   "name": "Al-Ahram",
+   "country": "EG",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "medium",
+   "note": "State-owned."
+  },
+  {
+   "domain": "english.ahram.org.eg",
+   "name": "Ahram Online",
+   "country": "EG",
+   "leaning": "state media",
+   "source": "Wikipedia / RSF (ownership & funding)",
+   "confidence": "medium",
+   "note": "State-owned."
+  }
+ ]
+}
