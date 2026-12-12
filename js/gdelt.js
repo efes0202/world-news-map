@@ -44,7 +44,7 @@ async function fetchOnce(params, signal) {
   const url = BASE + '?' + new URLSearchParams({ format: 'json', ...params });
   let res;
   try { res = await fetch(url, { signal }); }
-  catch (e) { if (e.name === 'AbortError') throw e; throw new GdeltError('network', 'Could not reach GDELT (network error or blocked).'); }
+  catch (e) { if (e.name === 'AbortError') throw e; throw new GdeltError('network', 'Could not reach GDELT. This is usually its rate limit: GDELT sends no CORS headers on HTTP 429, so browsers report it as a network error.'); }
   const text = await res.text();
   if (res.status === 429) throw new GdeltError('rate_limit', 'GDELT is rate limiting us (max 1 request per 5 seconds, shared per network).');
   if (!res.ok) throw new GdeltError('server', 'GDELT answered with HTTP ' + res.status + '.');
@@ -72,7 +72,7 @@ export async function gdelt(params, { ttl = CACHE_TTL_MS, signal, onWait, retrie
     } catch (e) {
       if (e.name === 'AbortError') throw e;
       lastErr = e;
-      if (e.kind === 'rate_limit' && attempt < retries) {
+      if ((e.kind === 'rate_limit' || e.kind === 'network') && attempt < retries) {
         const wait = 8000 + attempt * 7000;
         onWait && onWait({ attempt: attempt + 1, wait, error: e });
         await sleep(wait);

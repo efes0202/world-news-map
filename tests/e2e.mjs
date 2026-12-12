@@ -93,6 +93,20 @@ try {
     await d.click('.seg button:nth-child(2)');
     await shot(d, 'desktop-05-compare-by-country');
   }
+  // AI code path against a MOCKED OpenAI-compatible endpoint (no real key exists yet)
+  if (!err) {
+    let auth = null;
+    await d.route('https://llm.example.test/v1/chat/completions', r => { auth = r.request().headers()['authorization']; r.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'content-type': 'application/json' }, body: JSON.stringify({ choices: [{ message: { content: '- MOCK summary bullet one\n- MOCK summary bullet two' } }] }) }); });
+    await d.evaluate(() => localStorage.setItem('wnm:ai:v1', JSON.stringify({ baseUrl: 'https://llm.example.test/v1', model: 'test', key: 'sk-test-key' })));
+    await d.locator('#panel-body').evaluate(el => (el.scrollTop = 0));
+    await d.click('.seg button:nth-child(2)'); await d.click('.seg button:nth-child(1)');
+    await d.waitForSelector('button:has-text("Generate AI summaries")');
+    await d.click('button:has-text("Generate AI summaries")');
+    await d.waitForSelector('.persp.ai li', { timeout: 30000 });
+    ok('AI path: summaries rendered from OpenAI-compatible endpoint (mocked)', (await d.locator('.persp.ai li').count()) >= 2 && auth === 'Bearer sk-test-key');
+    await shot(d, 'desktop-05b-ai-summaries-mocked');
+    await d.evaluate(() => localStorage.removeItem('wnm:ai:v1'));
+  }
   // settings dialog
   await d.click('#btn-ai');
   await d.waitForSelector('#dlg-ai[open]');

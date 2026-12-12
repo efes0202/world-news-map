@@ -57,6 +57,7 @@ Deep links: `#country=BE`, `#story=climate`.
 
 * **GDELT DOC 2.0** (`https://api.gdeltproject.org/api/v2/doc/doc`), free, keyless.
   * CORS: responses carry `Access-Control-Allow-Origin: *`, so the browser can call it directly (checked with a cross-origin request, including from the Playwright run). No proxy needed for the prototype.
+  * **Gotcha:** only successful (HTTP 200) responses carry that header. A throttled request (HTTP 429) has none, so in a browser it shows up as a CORS/network error, not as "429". The client therefore treats network errors like rate limits (retry with backoff, then cache, then the bundled sample).
   * Rate limit: **one request per 5 seconds** per IP, otherwise HTTP 429 with a plain-text body. In practice the limit was hit often from our test machine (shared network), so the client queues and retries. Expect slow loads on busy networks.
   * `sourcecountry:BE` alone is a valid query and returns the article list with `sourcecountry` as a full name ("Belgium").
     Free-text terms shorter than 3 characters make GDELT silently return `{}`.
@@ -75,8 +76,9 @@ Deep links: `#country=BE`, `#story=climate`.
 4. **Tone** is GDELT's automatic sentiment score (-10..+10) over all matching articles from that group's domains; treat as rough.
 5. **AI summaries need your own key**, and are only as good as the headlines (no article text is read). The prompt forbids adding facts, but LLMs can still err; the UI labels them "AI-generated". Without a key nothing is invented: you get the keyword view.
 6. **Keys in the browser are fine for a prototype only.** The key is stored in `localStorage`, so any script on the page or anyone using the browser profile can read it, and the provider must allow browser (CORS) calls (OpenAI does; some do not). Production needs a small backend/proxy that holds the key.
-7. GDELT is rate limited and sometimes slow or down; the app degrades to cache → sample snapshot → error message.
-8. Not tested on Safari/Firefox yet (Chrome desktop and a 390×844 phone viewport only).
+7. In our test environment GDELT throttled most requests (shared IP), so the live browser runs mostly ended in the fallback path; `data/snapshot.json` holds real GDELT results for NL, DE, TR, UA, IL, CN and the story "Ukraine" (fetched 2026-12-12). Other countries show an error until the live call succeeds.
+8. GDELT is rate limited and sometimes slow or down; the app degrades to cache → sample snapshot → error message.
+9. Not tested on Safari/Firefox yet (Chrome desktop and a 390×844 phone viewport only).
 
 ## Tests
 
