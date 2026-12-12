@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>World News Map — see how countries and outlets cover the news</title>
+<meta name="description" content="Click a country to read its own media, then compare how left, center, right and state outlets cover the same story.">
+<meta name="theme-color" content="#0b0f17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230b0f17' stroke='%235eead4' stroke-width='2'/%3E%3Cpath d='M4 16h24M16 2c5 5 5 23 0 28M16 2c-5 5-5 23 0 28' fill='none' stroke='%235eead4' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo" aria-hidden="true">◍</span><span class="brand-name">World News Map</span><span class="beta">prototype</span></div>
+  <nav class="nav" aria-label="Main">
+    <button class="nav-btn" id="nav-map" data-view="country" aria-pressed="true">Country<span class="xs-hide"> news</span></button>
+    <button class="nav-btn" id="nav-compare" data-view="compare" aria-pressed="false">Compare<span class="xs-hide"> a story</span></button>
+  </nav>
+  <div class="top-actions">
+    <button class="icon-btn" id="btn-ai" title="AI settings" aria-label="AI settings">✦<span class="dot" id="ai-dot" hidden></span></button>
+    <button class="icon-btn" id="btn-about" title="About this prototype" aria-label="About this prototype">ⓘ</button>
+  </div>
+</header>
+
+<main class="stage">
+  <div id="map" aria-label="World map. Click a country to see its news."></div>
+  <div class="map-ui">
+    <div class="finder">
+      <input id="finder" list="country-list" placeholder="Find a country…" autocomplete="off" aria-label="Find a country">
+      <datalist id="country-list"></datalist>
+    </div>
+    <div class="zoom">
+      <button id="zoom-in" aria-label="Zoom in">+</button>
+      <button id="zoom-out" aria-label="Zoom out">−</button>
+      <button id="zoom-reset" aria-label="Reset view">⟲</button>
+    </div>
+    <div class="legend" id="legend"><span><i class="sw sw-rated"></i>Has outlet ratings</span><span><i class="sw sw-plain"></i>No ratings yet</span></div>
+    <div class="hint" id="hint">Tap a country to read its own media</div>
+  </div>
+  <div class="map-tip" id="tip" hidden></div>
+
+  <aside class="panel" id="panel" aria-hidden="true" aria-label="Details">
+    <button class="sheet-handle" id="sheet-handle" aria-label="Expand or collapse panel"><span></span></button>
+    <div class="panel-head">
+      <div class="tabs" role="tablist">
+        <button role="tab" id="tab-country" data-tab="country" aria-selected="true">Country</button>
+        <button role="tab" id="tab-compare" data-tab="compare" aria-selected="false">Compare</button>
+      </div>
+      <button class="icon-btn" id="panel-close" aria-label="Close panel">✕</button>
+    </div>
+    <div class="panel-body" id="panel-body"></div>
+  </aside>
+</main>
+
+<dialog id="dlg-ai">
+  <form method="dialog" class="dlg" id="ai-form">
+    <h2>AI summaries</h2>
+    <p class="warn"><strong>Prototype warning.</strong> Your key is stored only in this browser (localStorage) and sent only to the endpoint below. Anyone with access to this browser profile can read it. Use a key with a low spending limit, never a shared or production key. A real product would keep the key on a server.</p>
+    <label>Endpoint (OpenAI-compatible)<input id="ai-base" type="url" placeholder="https://api.openai.com/v1" required></label>
+    <label>Model<input id="ai-model" type="text" placeholder="gpt-4o-mini" required></label>
+    <label>API key<input id="ai-key" type="password" autocomplete="off" placeholder="sk-…"></label>
+    <p class="muted small">Only headlines (title, outlet, country) are sent. The model is told not to add facts. Summaries describe framing in headlines, not truth.</p>
+    <div class="dlg-actions">
+      <button type="button" class="btn ghost" id="ai-remove">Remove key</button>
+      <span class="spacer"></span>
+      <button type="button" class="btn ghost" id="ai-cancel">Cancel</button>
+      <button type="submit" class="btn primary" id="ai-save">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-about">
+  <div class="dlg">
+    <h2>About this prototype</h2>
+    <p>Click a country to read the latest headlines from media <em>based in that country</em>. Use <strong>Compare a story</strong> to see how left, center, right and state outlets cover the same topic.</p>
+    <ul class="small">
+      <li><strong>News</strong>: GDELT DOC 2.0 (free, no key). Coverage depends on what GDELT monitors, and results can lag or be missing.</li>
+      <li><strong>Bias labels</strong>: a small hand-made list, <em>approximate</em> and not verified live. Outlets we are unsure about are shown as “unrated”.</li>
+      <li><strong>Perspectives</strong>: written by an AI only if you add your own key. Without it you get a plain keyword count, not a summary.</li>
+    </ul>
+    <div id="about-meta" class="small muted"></div>
+    <div class="dlg-actions"><span class="spacer"></span><button class="btn primary" id="about-close">Close</button></div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
